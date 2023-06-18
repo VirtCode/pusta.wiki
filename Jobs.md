@@ -42,7 +42,7 @@ Specific Properties are different for every job, based on its job type. Specific
 
 ## Types
 As mentioned, there are different types of jobs which do different things. Of which type a job is, is specified as seen by the specific `type` property. Each type does have a different function and thus requires different specific properties. Currently the job types include:
-- [`file`](Jobs__file) - Copies a file from the module to a specific location
+- [`file`](File-Job) - Copies a file from the module to a specific location
 - [`package`](Package-Job) - Installs a specific package on the system using the configured package manager
 - [`script`](Script-Job) - Executes a script from the module on installation
 - [`command`](Jobs__command) - Runs a custom command upon installation
