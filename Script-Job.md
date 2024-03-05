@@ -1,6 +1,6 @@
 The `script` job is the most versatile job of them all. With it, you can run a custom script when installing, making it very powerful.
 
-The script job is very similar to its sibling, the [`command` job](Jobs__command).
+The script job is very similar to its sibling, the [`command` job](Command-Job).
 
 ## Definition and Properties
 The script job uses `script` as its type identifier. All properties are listed here:

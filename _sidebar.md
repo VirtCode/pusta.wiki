@@ -9,7 +9,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Package Job](Package-Job) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Command Job](Command-Job) <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Script Job](Script-Job) <br>
-[Dependencies](Dependencies)
+[Dependencies](Dependencies) <br>
+[Variables](Variables) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Modifiers](Modifiers) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Control Flow](Control-Flow)
 
 **Working with Pusta:**<br>
 [Workflow](Workflow) <br>
