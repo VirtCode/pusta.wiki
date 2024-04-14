@@ -56,7 +56,7 @@ So all variable references, or more generally, all references for the pusta temp
 
 Note that when referencing just a variable, the variable **has to be a value** and may not be an object or list.
 
-There are more advanced usages of variables, but those are not described here. See [modifiers](Modifiers) for how you can modify the contents of your variables before inserting. Or see [control flow](Control-Flow) for information about you can create advanced control flow like if statements.
+There are more advanced usages of variables, but those are not described here. See [modifiers](Variables__modifiers) for how you can modify the contents of your variables before inserting. Or see [control flow](Variables__control) for information about you can create advanced control flow like if statements.
 
 ## Example
 An example showing the loading order and insertion. We assume the system has the hostname `example`. This example will specify some variable definitions and then see what they are evaluated to by echoing things to console. Yes, it is a very boring example. 

@@ -142,7 +142,7 @@ Now go on and create your configuration or port your existing one to Pusta. Have
 Here are a few topics which may now be relevant to you:
 - See how to [configure](Configuration) Pusta to work with your system.
 - Have a look at the [package job](Package-Job), which installs system packages.
-- Learn how to set the [script](Script-Job#definition-and-properties) or [file](File-Job#definition-and-properties) job to operate with root privileges. 
+- Learn how to set the [script](Script-Job#definition-and-properties) or [file](Jobs__file#definition-and-properties) job to operate with root privileges. 
 - Create relationships between modules in the form of [dependencies](Dependencies).
 - Unlock the potential of [variables](Variables) shared between your modules.
 
